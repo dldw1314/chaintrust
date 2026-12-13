@@ -1,0 +1,31 @@
+{
+  "sha256": "cc7b22c34529ea9d7f3a08af8e39e83f6849546f41a46b61ed36a3d71b15560e",
+  "deploy": {
+    "hash": "0x476dbb70380730d9e505fbbaed4392e5ef8c9b96b83da680dbd5228c83935c72",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0x69229942b2b55c855ccFceeD3B61F3f125aF9616",
+  "write": {
+    "hash": "0xb24f14e73920683fbf1c03352dab42ff324d99f5e5bcc6adf1cdab37118b8d35",
+    "key": "0x6bae5cf124fd341c9edeb2cbbda758cfccdd3f3a-6b04a220f7ae43618490ee89d5ee5708",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "restrictions": [],
+      "source": "https://api.exchange.coinbase.com/products/ETH-USD",
+      "status": "online",
+      "subject": "ETH-USD",
+      "terms": [],
+      "verdict": "ONLINE"
+    },
+    "expected": "ONLINE",
+    "passed": true
+  }
+}

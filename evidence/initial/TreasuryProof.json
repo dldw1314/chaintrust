@@ -1,0 +1,33 @@
+{
+  "sha256": "48cd253ec3a0b5266f2070a1b4bf00a84209000ce57049b8452b9d66e1c1e0b7",
+  "deploy": {
+    "hash": "0x095b81f777de07cabd74f0085967e17bbdcae358a18503d2a25e7b4e375fb7a6",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xe24DF8F667E8A70B1e9dBD74800E980F04212116",
+  "write": {
+    "hash": "0x12057fbde886c476cdedb4d32bf0a7841d1bd16c83cea2f77c8a8535ca18c0bd",
+    "key": "0xac3bd4e8bc0635d2c17438a7672932a1e4eb1a98-ee0ee89ca04b4cc2a1acb63fbce92370",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "subject": "0xe8c8d8b2dc4f56835f4a088568b3e79a99744917f8253bd75cd6e081ff877796",
+      "terms": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xab36d391160e5dc36d229d35a69e8e4d37e55a7c",
+        "0xc435b22e07d4e5bc75b0adf10ead3241e5292cf9",
+        "3668843229687379"
+      ],
+      "verdict": "INSUFFICIENT_EVIDENCE"
+    },
+    "expected": "EXACT",
+    "passed": false
+  }
+}

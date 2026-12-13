@@ -1,0 +1,38 @@
+{
+  "sha256": "5ce792cfe3c61bc9b6265bdadf35eac42cdce90b5dda0cd9e05fdac6c15964bc",
+  "deploy": {
+    "hash": "0xd89c864707ee5c8a58b493a952d7a3a3e8b7362627c2649e719bee7b16a4da52",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0x0586A24C7a42C1d35C4CFBDdbF258BE145Ab3a14",
+  "write": {
+    "hash": "0x6eb03ee93b5e183a4d7dcabf75cbc0c5e614e197da9a5c3aa828d8ea99df73eb",
+    "key": "0xda1e7d4ec7758c8ee81f7222d19ceb461edbd396-f9f65bf512a24ec09b568f8913335410",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "block": 26618612,
+      "net": "3668843229687379",
+      "returned": "0",
+      "sent": "3668843229687379",
+      "source": "https://eth.blockscout.com/api/v2/transactions/0xe8c8d8b2dc4f56835f4a088568b3e79a99744917f8253bd75cd6e081ff877796",
+      "subject": "0xe8c8d8b2dc4f56835f4a088568b3e79a99744917f8253bd75cd6e081ff877796",
+      "terms": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xab36d391160e5dc36d229d35a69e8e4d37e55a7c",
+        "0xc435b22e07d4e5bc75b0adf10ead3241e5292cf9",
+        "3668843229687379"
+      ],
+      "verdict": "EXACT"
+    },
+    "expected": "EXACT",
+    "passed": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "sha256": "524fb12f7a688846210b9752c0ba3264d4b59feb43deff528900fac22d78e406",
+  "deploy": {
+    "hash": "0x6ed1b59f09e043898b5bdc03f4f3f058c89b445b0d61a1537355b31f41f8cb08",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xC72218522CB51796DcB8Eec38a8C3eB2BDE4e6Bf",
+  "write": {
+    "hash": "0x81337e54f9a240e4a4950d0cd1494a7fe805461e92ef4918b9923c71061d0b24",
+    "key": "0xa0b0d0bbe60edece1da6f3a81bb6cc4e1a95514c-7107dbdb02b347dc8e01af09e40e8e5f",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "blob": "82ec1625bb598a690eb94795ffab391d6d14cf8d",
+      "source": "https://api.github.com/repos/aave/aave-v3-core/contents/audits",
+      "subject": "aave/aave-v3-core",
+      "terms": [
+        "01-11-2021_OpenZeppelin_AaveV3.pdf",
+        "82ec1625bb598a690eb94795ffab391d6d14cf8d"
+      ],
+      "verdict": "BLOB_MATCH"
+    },
+    "expected": "BLOB_MATCH",
+    "passed": true
+  }
+}

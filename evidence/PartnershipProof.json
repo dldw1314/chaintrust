@@ -1,0 +1,55 @@
+{
+  "sha256": "5d59eb6024aa69c5320fffcfcdee0278eb9245c1fe1b4097e7bf399db1e94b2f",
+  "deploy": {
+    "hash": "0xa4c746a01dc4c3066c694db8cdfc5010d6505c44fac660e3c6cd436610e1307d",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0xb3c9C1Be65EbFAd3fC40F328394B2669cEfDdB84",
+  "first": {
+    "hash": "0x49025e5b58d72815dabd11637376d8d54359c60c4954cdba1b2f4d531773ec2e",
+    "key": "0xb102d1b6838f0e5f3f291cf81ab703c1769dcec3-b67a882438954142a7f67c74bddb0195",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "source": "https://api.github.com/repos/aave/aave-v3-core/readme",
+      "subject": "aave/aave-v3-core",
+      "terms": [
+        "0x86f2f5d477da8a4a1371c288575f96c1caa37107",
+        "0xb102d1b6838f0e5f3f291cf81ab703c1769dcec3",
+        "025e22ca9044b89fa68354ffc43da7a29494f822"
+      ],
+      "verdict": "AWAITING_PEER"
+    },
+    "expected": "AWAITING_PEER",
+    "passed": true
+  },
+  "write": {
+    "hash": "0x00c9b05cbae5b32d42173e3ba3915c8af3c54f95660968c540876b98621bcfa6",
+    "key": "0x86f2f5d477da8a4a1371c288575f96c1caa37107-bda44508b13943d99b1a815b8220843b",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "peer_case": "0xb102d1b6838f0e5f3f291cf81ab703c1769dcec3-b67a882438954142a7f67c74bddb0195",
+      "source": "https://api.github.com/repos/aave/aave-v3-core/readme",
+      "subject": "aave/aave-v3-core",
+      "terms": [
+        "0x86f2f5d477da8a4a1371c288575f96c1caa37107",
+        "0xb102d1b6838f0e5f3f291cf81ab703c1769dcec3",
+        "025e22ca9044b89fa68354ffc43da7a29494f822"
+      ],
+      "verdict": "BOTH_ATTESTED"
+    },
+    "expected": "BOTH_ATTESTED",
+    "passed": true
+  }
+}

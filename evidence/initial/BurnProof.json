@@ -1,0 +1,32 @@
+{
+  "sha256": "3cd2df78b34a00b04c43ab979f136a8b71b23322d477c6e3761e1c2c3688fffd",
+  "deploy": {
+    "hash": "0xa451b76a85aca05c54c4a51bd647f0cc4272268e7a8a7aab964d2db04b35e6aa",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN"
+  },
+  "address": "0x84B79cb0208A3B74dd29e29F9c41b43ca072BeA2",
+  "write": {
+    "hash": "0x3048ab539bc4dd704db593e8f88a311d170374cfafd6a9f55e20f4272d735764",
+    "key": "0x23f576794bcedc13cced6dcd786e5058bef03a11-139078eda38444398431d3c3089f0125",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "execution": "FINISHED_WITH_RETURN",
+    "result": {
+      "subject": "0xe8c8d8b2dc4f56835f4a088568b3e79a99744917f8253bd75cd6e081ff877796",
+      "terms": [
+        "0x12d9fe4c9494dc363c6290bfdbb2bd9ed6358c13",
+        "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "15007346230116176611"
+      ],
+      "verdict": "INSUFFICIENT_EVIDENCE"
+    },
+    "expected": "SINK_MATCH",
+    "passed": false
+  }
+}
